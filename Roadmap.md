@@ -5,7 +5,7 @@
     * automatic / half automatic over CLI or webbrowser
       * notification if update available
   * Installer
-  * Syscalls over one central executable file
+  * Syscalls over one central executable file WITH logging
   * Revise mobile version of the webpage (iOS)
   * REST API
     * Connect multible piScreens
