@@ -5,9 +5,12 @@
     * automatic / half automatic over CLI or webbrowser
       * notification if update available
   * Installer
-  * Syscalls over one central executable file WITH logging
+  * Syscalls over one central executable file
   * Revise mobile version of the webpage (iOS)
   * REST API
     * Connect multible piScreens
     * Manage multible piScreens
   * Darkmode
+  * Logging with Syslog server
+  * Extended display protocol support
+
