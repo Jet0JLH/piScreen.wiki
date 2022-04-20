@@ -8,9 +8,10 @@
   * Syscalls over one central executable file
   * Revise mobile version of the webpage (iOS)
   * REST API
-    * Connect multible piScreens
-    * Manage multible piScreens
+  * Connect multible piScreens
+  * Manage multible piScreens
   * Darkmode
   * Logging with Syslog server
   * Extended display protocol support
+  * Export / import
 
