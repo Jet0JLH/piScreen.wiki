@@ -12,10 +12,10 @@
 >sudo apt install python3
 3. Now download the **install.zip** of the latest release from the [releases page](https://github.com/Jet0JLH/piScreen/releases).
 >**For example:** wget https://github.com/Jet0JLH/piScreen/releases/download/v1.1.0/install.zip
-4. Unzip the install.zip
+4. Unzip the install.zip.
 >unzip install.zip
-5. Change to the extracted directory
+5. Change to the extracted directory.
 >cd install
-6. Execute the installer
+6. Execute the installer.
 >sudo ./install.py
 7. Have fun with piScreen.
