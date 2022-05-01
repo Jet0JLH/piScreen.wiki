@@ -12,6 +12,7 @@
   * Manage multible piScreens
   * Darkmode
   * Logging with Syslog server
+  * Backup configs centralized
   * Extended display protocol support
   * Export / import
 
