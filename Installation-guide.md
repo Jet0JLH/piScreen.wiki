@@ -1,4 +1,4 @@
-# Installation guide
+# piScreen installation guide
 ## Requirements
 * Raspberry Pi with Raspberry Pi OS with desktop 64-bit already installed
 * A monitor which will be connected via HDMI (monitor should support the CEC protocol to control it)
@@ -19,3 +19,9 @@
 6. Execute the installer.
 >sudo ./install.py
 7. Have fun with piScreen.
+
+***
+
+## Usage
+* Visit the admin page via your webbrowser (replace raspberrypi with your actual hostname or ip address).
+>**For example:** https://raspberrypi/admin
