@@ -10,7 +10,7 @@
   * REST API
   * Connect multible piScreens
   * Manage multible piScreens
-  * Darkmode
+  * Darkmode ✔
   * Logging with Syslog server
   * Backup configs centralized
   * Extended display protocol support
