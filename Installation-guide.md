@@ -1,7 +1,7 @@
 # piScreen installation guide
 ## Requirements
-* Raspberry Pi with Raspberry Pi OS with desktop 64-bit already installed
-* A monitor which will be connected via HDMI (monitor should support the CEC protocol to control it)
+* Raspberry Pi 4 Model B with Raspberry Pi OS with desktop 64-bit already installed
+* A monitor which will be connected via HDMI (monitor should support the CEC or DDC/CI protocol to control it)
 * You have to use the standard pi user with the home directory at the standard path /home/pi
 
 ***
