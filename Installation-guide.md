@@ -4,6 +4,7 @@
 * A monitor which will be connected via HDMI (monitor should support the CEC or DDC/CI protocol to control it)
 * The display must be connected to HDMI port 0 (next to the USB-C port)
 * You have to use the standard pi user with the home directory at the standard path /home/pi
+* The desktop environment must be running. No desktop first run wizard should be displayed
 
 ***
 
